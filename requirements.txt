@@ -1,0 +1,17 @@
+aiohttp
+aiosqlite
+alembic
+dnspython
+email-validator
+fastapi
+passlib[bcrypt]
+pydantic
+pydantic-settings
+python-dotenv
+python-jose[cryptography]
+python-multipart
+python-whois
+requests
+rich
+sqlalchemy
+uvicorn
